@@ -6,11 +6,106 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
+
+    <!-- ============ SEO ============ -->
+    <title>WEBISM | Website Development, Custom Software &amp; Automation</title>
     <meta
       name="description"
-      content="HOPE builds modern websites, custom software and digital solutions that help businesses grow."
+      content="WEBISM builds modern business websites, e-commerce stores, booking systems, custom software and automation that help businesses grow. Get a free quote today."
     />
-    <title>HOPE | Software & Digital Solutions</title>
+    <meta
+      name="keywords"
+      content="WEBISM, website development, web design company, custom software development, e-commerce website, booking system, business automation, website maintenance"
+    />
+    <meta name="author" content="WEBISM" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#080c16" />
+    <!-- TODO: replace https://www.yourdomain.com/ with your real domain everywhere in this file -->
+    <link rel="canonical" href="https://www.yourdomain.com/" />
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WEBISM" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://www.yourdomain.com/" />
+    <meta
+      property="og:title"
+      content="WEBISM | Website Development, Custom Software &amp; Automation"
+    />
+    <meta
+      property="og:description"
+      content="Modern websites, custom software and digital solutions that help your business grow."
+    />
+    <!-- TODO: upload a 1200x630 image and use its real URL -->
+    <meta
+      property="og:image"
+      content="https://www.yourdomain.com/og-image.jpg"
+    />
+    <meta property="og:image:alt" content="WEBISM - Software and digital solutions" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="WEBISM | Website Development, Custom Software &amp; Automation"
+    />
+    <meta
+      name="twitter:description"
+      content="Modern websites, custom software and digital solutions that help your business grow."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.yourdomain.com/og-image.jpg"
+    />
+
+    <!-- Favicon (inline, no extra file needed) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080c16'/%3E%3Ctext x='50' y='68' font-size='58' font-weight='900' text-anchor='middle' fill='%2355eee0' font-family='Arial'%3EW%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Structured data (helps Google understand the business) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://www.yourdomain.com/#website",
+            "url": "https://www.yourdomain.com/",
+            "name": "WEBISM",
+            "alternateName": ["Webism", "WEBISM Software & Digital Solutions"],
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.yourdomain.com/#business",
+            "name": "WEBISM",
+            "url": "https://www.yourdomain.com/",
+            "description": "WEBISM builds modern websites, e-commerce stores, booking systems, custom software and business automation.",
+            "image": "https://www.yourdomain.com/og-image.jpg",
+            "email": "YOUR_EMAIL@example.com",
+            "areaServed": "Worldwide",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Digital services",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business websites" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-commerce websites" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom software" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Booking systems" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business automation" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Maintenance and support" } }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+
     <style>
       :root {
         --bg: #080c16;
@@ -51,6 +146,14 @@
       :focus-visible {
         outline: 2px solid var(--cyan);
         outline-offset: 3px;
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
       }
       #bar {
         position: fixed;
@@ -236,9 +339,10 @@
       }
       .ld-logo {
         position: relative;
-        font-size: 46px;
+        font-size: 30px;
         font-weight: 900;
-        letter-spacing: 6px;
+        letter-spacing: 4px;
+        white-space: nowrap;
         color: #ffffff22;
       }
       .ld-logo b {
@@ -727,7 +831,8 @@
           margin-bottom: 10px;
         }
         .ld-logo {
-          font-size: 26px;
+          font-size: 18px;
+          letter-spacing: 3px;
         }
         .ld-num {
           font-size: 44px;
@@ -789,7 +894,8 @@
           height: 150px;
         }
         .ld-logo {
-          font-size: 34px;
+          font-size: 22px;
+          letter-spacing: 3px;
         }
         footer {
           flex-direction: column;
@@ -813,7 +919,6 @@
     </style>
   </head>
 
-  //BODY STARTS FROM HERE 
   <body>
     <div id="loader" role="status" aria-live="polite">
       <div class="half h1"></div>
@@ -821,7 +926,7 @@
       <div class="ld-in">
         <div class="ld-orb">
           <i></i><i></i><i></i>
-          <div class="ld-logo">HOPE.<b id="ldlogo">HOPE.</b></div>
+          <div class="ld-logo">WEBISM.<b id="ldlogo">WEBISM.</b></div>
         </div>
         <div class="ld-num"><span id="ldnum">0</span><small>%</small></div>
         <div class="ld-track"><b id="ldfill"></b></div>
@@ -836,23 +941,27 @@
     <div id="bar"></div>
     <canvas id="gl" aria-hidden="true"></canvas>
 
-    <nav>
-      <a href="#top" class="logo">HOPE.</a>
-      <div class="nav-links">
-        <a href="#services">Services</a><a href ="discover.html">Discover</a>
-        <a href ="process.html">Process</a><a href="#about">About</a
-        ><a href="#process">Process</a><a href="#contact">Contact</a>
-      </div>
-      <a href="#contact" class="btn">Start a project</a>
-      <button
-        class="menu"
-        id="menu"
-        aria-label="Toggle menu"
-        aria-expanded="false"
-      >
-        <span></span><span></span>
-      </button>
-    </nav>
+    <header>
+      <nav aria-label="Main navigation">
+        <a href="#top" class="logo" aria-label="WEBISM home">WEBISM.</a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="discover.html">Discover</a>
+          <a href="#about">About</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a href="#contact" class="btn">Start a project</a>
+        <button
+          class="menu"
+          id="menu"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+      </nav>
+    </header>
 
     <main id="top">
       <!-- 3D scroll story: scrolling flies the camera through the scene -->
@@ -861,7 +970,7 @@
           <div class="chap" data-i="0">
             <div class="eyebrow">Software · Websites · Automation</div>
             <h1>
-              We build digital solutions that help your
+              WEBISM builds digital solutions that help your
               <span class="grad">business grow.</span>
             </h1>
             <p>Scroll down and fly through what we make.</p>
@@ -908,16 +1017,18 @@
       </div>
 
       <!-- Normal pages -->
-      <section class="page" id="services">
+      <section class="page" id="services" aria-labelledby="services-title">
         <div class="eyebrow" style="text-align: center">What we do</div>
-        <h2 class="heading rv">Technology for your next step.</h2>
+        <h2 class="heading rv" id="services-title">
+          Website development &amp; software for your next step.
+        </h2>
         <p class="intro rv">
           Practical, modern digital solutions for shops, startups, professionals
           and growing businesses.
         </p>
         <div class="services">
           <article class="card rv">
-            <div class="icon">🌐</div>
+            <div class="icon" aria-hidden="true">🌐</div>
             <h3>Business websites</h3>
             <p>
               Professional websites that showcase your services, location,
@@ -926,7 +1037,7 @@
             <span class="tag">Be visible online</span>
           </article>
           <article class="card rv">
-            <div class="icon">🛒</div>
+            <div class="icon" aria-hidden="true">🛒</div>
             <h3>E-commerce websites</h3>
             <p>
               Online storefronts to display products, receive enquiries and help
@@ -935,7 +1046,7 @@
             <span class="tag">Reach more customers</span>
           </article>
           <article class="card rv">
-            <div class="icon">⚙️</div>
+            <div class="icon" aria-hidden="true">⚙️</div>
             <h3>Custom software</h3>
             <p>
               Purpose-built tools to organize business information, manage
@@ -944,7 +1055,7 @@
             <span class="tag">Built for your needs</span>
           </article>
           <article class="card rv">
-            <div class="icon">📱</div>
+            <div class="icon" aria-hidden="true">📱</div>
             <h3>Booking systems</h3>
             <p>
               Web-based booking and enquiry systems so customers can request
@@ -953,7 +1064,7 @@
             <span class="tag">Make booking easier</span>
           </article>
           <article class="card rv">
-            <div class="icon">🤖</div>
+            <div class="icon" aria-hidden="true">🤖</div>
             <h3>Business automation</h3>
             <p>
               Automated notifications, form processing and other workflows that
@@ -962,8 +1073,8 @@
             <span class="tag">Work more efficiently</span>
           </article>
           <article class="card rv">
-            <div class="icon">🛠️</div>
-            <h3>Maintenance & support</h3>
+            <div class="icon" aria-hidden="true">🛠️</div>
+            <h3>Maintenance &amp; support</h3>
             <p>
               Ongoing website updates, technical assistance, backups and agreed
               maintenance services.
@@ -973,11 +1084,11 @@
         </div>
       </section>
 
-      <section class="page alt" id="about">
+      <section class="page alt" id="about" aria-labelledby="about-title">
         <div class="about-grid">
           <div class="rv">
-            <div class="eyebrow">Why choose HOPE?</div>
-            <h2>
+            <div class="eyebrow">Why choose WEBISM?</div>
+            <h2 id="about-title">
               Good technology should solve
               <span class="grad">real problems.</span>
             </h2>
@@ -1009,8 +1120,8 @@
         </div>
       </section>
 
-      <section class="page" id="process">
-        <h2 class="heading rv">From idea to launch.</h2>
+      <section class="page" id="process" aria-labelledby="process-title">
+        <h2 class="heading rv" id="process-title">From idea to launch.</h2>
         <p class="intro rv">
           A straightforward process that keeps your project focused.
         </p>
@@ -1030,7 +1141,7 @@
           </div>
           <div class="step rv">
             <b>STEP 3</b>
-            <h3>Launch & support</h3>
+            <h3>Launch &amp; support</h3>
             <p>
               We deliver the project and provide any agreed maintenance or
               support.
@@ -1039,11 +1150,13 @@
         </div>
       </section>
 
-      <section class="page contact" id="contact">
+      <section class="page contact" id="contact" aria-labelledby="contact-title">
         <div class="contact-grid">
           <div class="rv">
             <div class="eyebrow">Let’s work together</div>
-            <h2>Have an idea? <span class="grad">Let’s build it.</span></h2>
+            <h2 id="contact-title">
+              Have an idea? <span class="grad">Let’s build it.</span>
+            </h2>
             <p>
               Tell us about your business and what you want to create. We’ll
               start a conversation about the right solution for you.
@@ -1055,6 +1168,7 @@
               ><input
                 id="name"
                 name="name"
+                autocomplete="name"
                 placeholder="Enter your name"
                 required
               />
@@ -1065,6 +1179,7 @@
                 id="email"
                 name="email"
                 type="email"
+                autocomplete="email"
                 placeholder="you@example.com"
                 required
               />
@@ -1099,9 +1214,9 @@
     </main>
 
     <footer>
-      <a href="#top" class="logo">HOPE.</a>
+      <a href="#top" class="logo" aria-label="WEBISM home">WEBISM.</a>
       <span>Building useful technology for growing businesses.</span>
-      <span>© <span id="year"></span> HOPE. All rights reserved.</span>
+      <span>© <span id="year"></span> WEBISM. All rights reserved.</span>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -1456,7 +1571,7 @@
               "mailto:" +
               businessEmail +
               "?subject=" +
-              encodeURIComponent("HOPE Project Enquiry - " + sv) +
+              encodeURIComponent("WEBISM Project Enquiry - " + sv) +
               "&body=" +
               encodeURIComponent(
                 "Name: " +
@@ -1471,5 +1586,7 @@
           });
       })();
     </script>
+  </body>
+</html>
   </body>
 </html>
