@@ -1554,30 +1554,31 @@
           .getElementById("contact-form")
           .addEventListener("submit", function (e) {
             e.preventDefault();
-            var n = name.value.trim(),
-              em = email.value.trim(),
-              sv = service.value,
-              m = message.value.trim(),
-              st = document.getElementById("form-status");
-            var businessEmail =
-              "chakrabortyjoyraj4@gmail.com"; /* Replace with your real business email. */
-            st.textContent = "Opening your email app to send the enquiry.";
-            location.href =
-              "mailto:" +
-              businessEmail +
-              "?subject=" +
-              encodeURIComponent("WEBISM Project Enquiry - " + sv) +
-              "&body=" +
-              encodeURIComponent(
-                "Name: " +
-                  n +
-                  "\nEmail: " +
-                  em +
-                  "\nService: " +
-                  sv +
-                  "\n\nProject details:\n" +
-                  m,
-              );
+        
+            var n = document.getElementById("name").value.trim();
+            var em = document.getElementById("email").value.trim();
+            var sv = document.getElementById("service").value;
+            var m = document.getElementById("message").value.trim();
+        
+            var businessEmail = "chakrabortyjoyraj4@gmail.com";
+        
+            var subject = "WEBISM Project Enquiry - " + sv;
+        
+            var body =
+              "Name: " + n +
+              "\nEmail: " + em +
+              "\nService: " + sv +
+              "\n\nProject details:\n" + m;
+        
+            var mailto =
+              "mailto:" + businessEmail +
+              "?subject=" + encodeURIComponent(subject) +
+              "&body=" + encodeURIComponent(body);
+        
+            document.getElementById("form-status").textContent =
+              "Opening your email application...";
+        
+            window.location.href = mailto;
           });
       })();
     </script>
